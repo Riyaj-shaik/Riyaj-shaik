@@ -18,9 +18,10 @@ Open to **AI/ML Engineer, GenAI, Python Developer and Software Engineer** roles 
 | [**OrchestraTask — Full-Stack Task Manager**](https://github.com/Riyaj-shaik/Task-manager-app) · [live](https://orchestratask.netlify.app) | Task manager with 6 REST endpoints, JWT/bcrypt auth and per-user tasks across Todo / In Progress / Done. Frontend on Netlify, backend on Render. | Node.js, Express, MongoDB Atlas, JWT, JavaScript |
 | [**Internal Policy Document Assistant (RAG)**](https://github.com/Riyaj-shaik/Internal-Policy-Document-Assistant-RAG-) | Local RAG over policy PDFs with source and page citations, refuses when the answer isn't in the documents, evaluated on a 10-question test set. | Python, Ollama (Llama 3.2 3B), sentence-transformers, ChromaDB |
 | [**Workforce Demand Forecasting**](https://github.com/Riyaj-shaik/workforce-demand-forecasting) | Workforce planning analytics: demand vs. capacity, skill gaps, utilization and staffing risk, with a dashboard and 25 tests. | Python, Pandas, NumPy, SQLite, Streamlit |
-| [**E-commerce Recommender (synthetic data)**](https://github.com/Riyaj-shaik/ecommerce-reco-synth) | Generates synthetic session/cart/purchase data and recommends products without leaking future data; beats a popularity baseline on NDCG@10. | Python (standard library only) |
 
-More: [Collections voicebot design](https://github.com/Riyaj-shaik/Kapture-AI-Delivery-Take-Home-Assignment-) (Vapi, tool calling) · [Fake profile & bot detection](https://github.com/Riyaj-shaik/Fake-profile-detection) (NLP, SVM/KNN/Naive Bayes, Django) · [Weather app](https://github.com/Riyaj-shaik/weather-app) ([live](https://weather-app-nine-chi-90.vercel.app/), React)
+| [**Collections Voicebot Design**](https://github.com/Riyaj-shaik/Kapture-AI-Delivery-Take-Home-Assignment-) | High-level design and Vapi agent for a loan-collections voicebot: verification-first state machine, tool definitions, and rules against disclosing details before verification. | Vapi, tool calling, prompt design |
+
+More: [Fake profile & bot detection](https://github.com/Riyaj-shaik/Fake-profile-detection) (NLP, SVM/KNN/Naive Bayes, Django) · [Weather app](https://github.com/Riyaj-shaik/weather-app) ([live](https://weather-app-nine-chi-90.vercel.app/), React)
 
 ---
 
